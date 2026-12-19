@@ -29,5 +29,3 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 .env.staging
-.env.*
-!.env.example

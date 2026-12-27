@@ -1,0 +1,8 @@
+# Dirotasi 27-12-2026 oleh Ammar: token WA lama dicabut
+a7cf5c7fced228bbf6b0cbda691e126042655ed8:config/services.php:generic-api-key:34
+
+# .env.staging (commit 41b69fe): MAIL_PASSWORD dirotasi 27-12-2026 oleh Ammar
+41b69fe6dbeddbb4617321fb58641943cb37b9f2:.env.staging:generic-api-key:28
+
+# .env.staging (commit 41b69fe): WA_GATEWAY_TOKEN staging dirotasi 27-12-2026 oleh Ammar
+41b69fe6dbeddbb4617321fb58641943cb37b9f2:.env.staging:generic-api-key:31
